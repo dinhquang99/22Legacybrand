@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>22 LEGACYBRAND AGENCY - Digital Marketing Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; scroll-behavior: smooth; }
+        /* Tùy chỉnh thanh cuộn */
+        ::-webkit-scrollbar { width: 10px; }
+        ::-webkit-scrollbar-track { background: #f1f1f1; }
+        ::-webkit-scrollbar-thumb { background: #009113; border-radius: 5px; }
+        
+        /* CSS cho Swiper Pagination (dấu chấm tròn ở banner) */
+        .swiper-pagination-bullet-active { background-color: #42e900 !important; width: 30px !important; border-radius: 5px !important; transition: all 0.3s ease; }
+    </style>
+</head>
+<body class="bg-white">
+
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md shadow-sm transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center space-x-2">
+                <div class="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center font-bold text-white text-xl">A</div>
+                <span class="text-xl font-extrabold tracking-tight">22<span class="text-blue-600">LEGACYBRAND</span></span>
+            </div>
+            
+            <div class="hidden lg:flex items-center space-x-10 font-semibold text-gray-700">
+                <a href="#" class="hover:text-blue-600 transition">Trang chủ</a>
+                <a href="#services" class="hover:text-blue-600 transition">Dịch vụ</a>
+                <a href="#projects" class="hover:text-blue-600 transition">Dự án</a>
+                <a href="#contact" class="bg-blue-600 text-white px-6 py-2.5 rounded-full hover:bg-blue-700 shadow-md transition">Liên hệ ngay</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="relative h-[90vh] pt-20 overflow-hidden bg-gray-900">
+        <div class="swiper myHeroSwiper h-full">
+            <div class="swiper-wrapper">
+                
+                <div class="swiper-slide relative flex items-center justify-center">
+                    <div class="absolute inset-0 bg-cover bg-center z-0 transition-transform duration-[5000ms] scale-105 hover:scale-100" 
+                         style="background-image: url('https://images.unsplash.com/photo-1557804506-669a67965ba0?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80');">
+                    </div>
+                    <div class="absolute inset-0 bg-black/60 z-10"></div>
+                    
+                    <div class="relative z-20 text-center text-white px-6 max-w-4xl" data-aos="fade-up">
+                        <span class="inline-block px-4 py-1 mb-6 text-sm font-bold tracking-wider text-blue-400 uppercase bg-blue-900/50 rounded-full border border-blue-500">Agency Số 1 Việt Nam</span>
+                        <h1 class="text-5xl lg:text-7xl font-extrabold leading-tight mb-6">Giải pháp Marketing<br><span class="text-blue-500">Đột phá doanh thu</span></h1>
+                        <p class="text-xl text-gray-300 mb-10 max-w-2xl mx-auto">Chúng tôi biến ý tưởng thành chiến dịch quảng cáo hiệu quả, tiếp cận đúng khách hàng mục tiêu.</p>
+                        <button class="bg-blue-600 text-white px-8 py-4 rounded-full font-bold hover:bg-blue-700 transition-all scale-100 hover:scale-105">Tư vấn chiến lược ngay</button>
+                    </div>
+                </div>
+
+                <div class="swiper-slide relative flex items-center justify-center">
+                    <div class="absolute inset-0 bg-cover bg-center z-0 transition-transform duration-[5000ms] scale-105 hover:scale-100" 
+                         style="background-image: url('https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80');">
+                    </div>
+                    <div class="absolute inset-0 bg-black/70 z-10"></div>
+                    
+                    <div class="relative z-20 text-center text-white px-6 max-w-4xl" data-aos="fade-up">
+                         <span class="inline-block px-4 py-1 mb-6 text-sm font-bold tracking-wider text-green-400 uppercase bg-green-900/50 rounded-full border border-green-500">Sáng tạo không giới hạn</span>
+                        <h1 class="text-5xl lg:text-7xl font-extrabold leading-tight mb-6">Thiết kế Website &<br><span class="text-green-500">Nhận diện thương hiệu</span></h1>
+                        <p class="text-xl text-gray-300 mb-10 max-w-2xl mx-auto">Xây dựng hình ảnh chuyên nghiệp trên môi trường số với giao diện chuẩn UI/UX.</p>
+                        <button class="bg-green-600 text-white px-8 py-4 rounded-full font-bold hover:bg-green-700 transition-all scale-100 hover:scale-105">Xem Portfolio</button>
+                    </div>
+                </div>
+
+            </div>
+            <div class="swiper-pagination !bottom-10"></div>
+        </div>
+    </section>
+    <section class="relative -mt-20 z-30 px-6">
+        <div class="max-w-6xl mx-auto bg-white rounded-3xl shadow-xl grid grid-cols-2 md:grid-cols-4 gap-8 p-10 text-center border border-gray-100">
+            <div data-aos="zoom-in" data-aos-delay="100">
+                <div class="text-4xl font-extrabold text-blue-600 mb-2">200+</div>
+                <div class="text-gray-600 font-semibold text-sm uppercase">Dự án thành công</div>
+            </div>
+            <div data-aos="zoom-in" data-aos-delay="200">
+                <div class="text-4xl font-extrabold text-blue-600 mb-2">50+</div>
+                <div class="text-gray-600 font-semibold text-sm uppercase">Chuyên gia sự</div>
+            </div>
+            <div data-aos="zoom-in" data-aos-delay="300">
+                <div class="text-4xl font-extrabold text-blue-600 mb-2">95%</div>
+                <div class="text-gray-600 font-semibold text-sm uppercase">Khách hàng hài lòng</div>
+            </div>
+            <div data-aos="zoom-in" data-aos-delay="400">
+                <div class="text-4xl font-extrabold text-blue-600 mb-2">10 Năm</div>
+                <div class="text-gray-600 font-semibold text-sm uppercase">Kinh nghiệm</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto mb-16" data-aos="fade-up">
+                <span class="text-blue-600 font-bold uppercase tracking-wider text-sm">Dịch vụ của chúng tôi</span>
+                <h2 class="text-4xl font-bold mt-4 mb-4">Giải pháp tăng trưởng toàn diện</h2>
+                <div class="w-20 h-1.5 bg-blue-600 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="group bg-white p-10 rounded-[2rem] border-2 border-transparent hover:border-blue-100 shadow-sm hover:shadow-2xl transition-all duration-300" data-aos="fade-up">
+                    <div class="w-16 h-16 bg-blue-100 text-blue-600 rounded-2xl flex items-center justify-center text-3xl mb-8 group-hover:scale-110 transition-transform">🎯</div>
+                    <h3 class="text-2xl font-bold mb-4">Quảng cáo Performance</h3>
+                    <p class="text-gray-500 mb-6">Tối ưu chi phí trên mỗi đơn hàng (CPA) với Facebook Ads, Google Ads và Tiktok Ads.</p>
+                    <a href="#" class="text-blue-600 font-bold flex items-center group-hover:gap-2 transition-all">Chi tiết <span>→</span></a>
+                </div>
+
+                <div class="group bg-white p-10 rounded-[2rem] border-2 border-transparent hover:border-blue-100 shadow-sm hover:shadow-2xl transition-all duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-16 h-16 bg-orange-100 text-orange-600 rounded-2xl flex items-center justify-center text-3xl mb-8 group-hover:scale-110 transition-transform">🎨</div>
+                    <h3 class="text-2xl font-bold mb-4">Sáng tạo Nội dung</h3>
+                    <p class="text-gray-500 mb-6">Sản xuất hình ảnh, video viral và viết content chuẩn Insight thu hút khách hàng.</p>
+                    <a href="#" class="text-blue-600 font-bold flex items-center group-hover:gap-2 transition-all">Chi tiết <span>→</span></a>
+                </div>
+
+                <div class="group bg-white p-10 rounded-[2rem] border-2 border-transparent hover:border-blue-100 shadow-sm hover:shadow-2xl transition-all duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-16 h-16 bg-green-100 text-green-600 rounded-2xl flex items-center justify-center text-3xl mb-8 group-hover:scale-110 transition-transform">🚀</div>
+                    <h3 class="text-2xl font-bold mb-4">SEO & Thiết kế Web</h3>
+                    <p class="text-gray-500 mb-6">Website chuẩn UI/UX, tối ưu hóa công cụ tìm kiếm để lên Top Google bền vững.</p>
+                    <a href="#" class="text-blue-600 font-bold flex items-center group-hover:gap-2 transition-all">Chi tiết <span>→</span></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-wrap items-end justify-between mb-16 gap-4" data-aos="fade-up">
+                <div>
+                    <span class="text-blue-600 font-bold uppercase tracking-wider text-sm">Portfolio</span>
+                    <h2 class="text-4xl font-bold mt-4">Dự án tiêu biểu</h2>
+                </div>
+                <a href="#" class="border-2 border-gray-900 px-6 py-3 rounded-full font-bold hover:bg-gray-900 hover:text-white transition-all">Xem tất cả dự án</a>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+                
+                <div class="group relative aspect-square rounded-2xl overflow-hidden cursor-pointer" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" 
+                         alt="Dự án 1" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-blue-900/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                         <div>
+                             <p class="text-blue-300 text-sm font-bold mb-1">Branding</p>
+                             <h4 class="text-white text-xl font-bold">Chiến dịch TechMaster</h4>
+                         </div>
+                    </div>
+                </div>
+
+                <div class="group relative aspect-square rounded-2xl overflow-hidden cursor-pointer" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" 
+                         alt="Dự án 2" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-blue-900/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                        <div>
+                            <p class="text-blue-300 text-sm font-bold mb-1">Social Media</p>
+                            <h4 class="text-white text-xl font-bold">F&B Promotion</h4>
+                        </div>
+                   </div>
+                </div>
+
+                <div class="group relative aspect-square rounded-2xl overflow-hidden cursor-pointer" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" 
+                         alt="Dự án 3" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                     <div class="absolute inset-0 bg-gradient-to-t from-blue-900/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                        <div>
+                            <p class="text-blue-300 text-sm font-bold mb-1">Web Design</p>
+                            <h4 class="text-white text-xl font-bold">E-commerce Platform</h4>
+                        </div>
+                   </div>
+                </div>
+
+                <div class="group relative aspect-square rounded-2xl overflow-hidden cursor-pointer" data-aos="zoom-in" data-aos-delay="400">
+                    <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" 
+                         alt="Dự án 4" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                     <div class="absolute inset-0 bg-gradient-to-t from-blue-900/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                        <div>
+                            <p class="text-blue-300 text-sm font-bold mb-1">SEO</p>
+                            <h4 class="text-white text-xl font-bold">Tăng trưởng Organic</h4>
+                        </div>
+                   </div>
+                </div>
+
+                </div>
+        </div>
+    </section>
+    <section id="contact" class="py-24 bg-gray-900 relative overflow-hidden">
+        <div class="absolute top-0 right-0 -translate-y-1/2 translate-x-1/4 w-[800px] h-[800px] bg-blue-600/20 rounded-full blur-3xl"></div>
+        
+        <div class="max-w-7xl mx-auto px-6 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="text-white" data-aos="fade-right">
+                    <h2 class="text-4xl lg:text-5xl font-extrabold mb-8 leading-tight">Sẵn sàng bùng nổ<br>doanh số cùng <span class="text-green-500">22 Legacybrand?</span></h2>
+                    <p class="text-gray-400 mb-12 text-lg">Để lại thông tin, chuyên gia của chúng tôi sẽ phân tích và tư vấn chiến lược miễn phí cho bạn trong vòng 30 phút.</p>
+                    
+                    <div class="space-y-8 font-medium">
+                        <div class="flex items-center space-x-5">
+                            <div class="w-14 h-14 bg-white/5 rounded-xl flex items-center justify-center text-blue-400 text-2xl border border-white/10">📍</div>
+                            <div>
+                                
+                                <p class="text-gray-400 text-sm">Văn phòng</p>
+                                <h4 class="text-xl">120 Yên Lãng, Đống Đa, Hà Nội</h4>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-5">
+                            <div class="w-14 h-14 bg-white/5 rounded-xl flex items-center justify-center text-green-400 text-2xl border border-white/10">📞</div>
+                            <div>
+                                <p class="text-gray-400 text-sm">Hotline tư vấn</p>
+                                <h4 class="text-xl">0372 140 139</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div data-aos="fade-up">
+                    <form class="bg-white p-8 md:p-10 rounded-[2.5rem] space-y-5 shadow-2xl">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-6">Nhận báo giá nhanh</h3>
+                        <div class="grid md:grid-cols-2 gap-5">
+                            <input type="text" placeholder="Họ tên của bạn" class="w-full px-5 py-4 rounded-xl bg-gray-50 border border-gray-200 focus:outline-none focus:ring-2 focus:ring-blue-600 transition-all">
+                            <input type="text" placeholder="Số điện thoại" class="w-full px-5 py-4 rounded-xl bg-gray-50 border border-gray-200 focus:outline-none focus:ring-2 focus:ring-blue-600 transition-all">
+                        </div>
+                        <input type="email" placeholder="Địa chỉ Email" class="w-full px-5 py-4 rounded-xl bg-gray-50 border border-gray-200 focus:outline-none focus:ring-2 focus:ring-blue-600 transition-all">
+                        <select class="w-full px-5 py-4 rounded-xl bg-gray-50 border border-gray-200 focus:outline-none focus:ring-2 focus:ring-blue-600 text-gray-500 transition-all appearance-none">
+                            <option>Dịch vụ quan tâm?</option>
+                            <option>Chạy Quảng cáo (Performance)</option>
+                            <option>Thiết kế Website / Branding</option>
+                            <option>Sáng tạo nội dung</option>
+                        </select>
+                        <button class="w-full bg-blue-600 text-white font-extrabold py-5 rounded-xl hover:bg-blue-700 hover:shadow-lg shadow-blue-600/30 transition-all text-lg">GỬI YÊU CẦU NGAY</button>
+                        <p class="text-center text-gray-500 text-sm">Cam kết bảo mật thông tin 100%</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-white pt-20 pb-10">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-12 mb-16">
+            <div class="md:col-span-2">
+                <div class="flex items-center space-x-2 mb-6">
+                    <div class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center font-bold text-white">A</div>
+                    <span class="text-xl font-extrabold">ADS<span class="text-blue-600">AGENCY</span></span>
+                </div>
+                <p class="text-gray-500 leading-relaxed mb-8 max-w-sm">Đơn vị tiên phong trong lĩnh vực quảng cáo chuyển đổi số tại Việt Nam. Chúng tôi cam kết mang lại giá trị thực cho sự phát triển bền vững của doanh nghiệp.</p>
+                <div class="flex space-x-3">
+                    <a href="#" class="w-10 h-10 border-2 border-gray-200 rounded-full flex items-center justify-center text-gray-400 hover:bg-blue-600 hover:text-white hover:border-blue-600 transition">F</a>
+                    <a href="#" class="w-10 h-10 border-2 border-gray-200 rounded-full flex items-center justify-center text-gray-400 hover:bg-blue-600 hover:text-white hover:border-blue-600 transition">In</a>
+                    <a href="#" class="w-10 h-10 border-2 border-gray-200 rounded-full flex items-center justify-center text-gray-400 hover:bg-blue-600 hover:text-white hover:border-blue-600 transition">Yt</a>
+                </div>
+            </div>
+            
+            <div>
+                <h4 class="font-bold text-lg mb-6">Dịch Vụ Chính</h4>
+                <ul class="text-gray-500 space-y-4 font-medium">
+                    <li><a href="#" class="hover:text-blue-600 transition">Quảng cáo Facebook</a></li>
+                    <li><a href="#" class="hover:text-blue-600 transition">Quảng cáo Google</a></li>
+                    <li><a href="#" class="hover:text-blue-600 transition">Tiktok Ads</a></li>
+                    <li><a href="#" class="hover:text-blue-600 transition">Thiết kế Website</a></li>
+                </ul>
+            </div>
+             <div>
+                <h4 class="font-bold text-lg mb-6">Công Ty</h4>
+                <ul class="text-gray-500 space-y-4 font-medium">
+                    <li><a href="#" class="hover:text-blue-600 transition">Về chúng tôi</a></li>
+                    <li><a href="#" class="hover:text-blue-600 transition">Tuyển dụng</a></li>
+                    <li><a href="#" class="hover:text-blue-600 transition">Liên hệ</a></li>
+                    <li><a href="#" class="hover:text-blue-600 transition">Chính sách bảo mật</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="text-center text-gray-500 text-sm border-t border-gray-100 pt-8 max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center">
+            <p>© 22 LEGACY BRAND AGENCY . All rights reserved.</p>
+            <p class="mt-2 md:mt-0">Designed by You.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    
+    <script>
+        // Khởi tạo hiệu ứng cuộn trang AOS
+        AOS.init({ duration: 800, once: true, offset: 100 });
+
+        // Khởi tạo Slider cho Banner Chính
+        var swiper = new Swiper(".myHeroSwiper", {
+            slidesPerView: 1,
+            spaceBetween: 0,
+            loop: true, // Cho phép lặp lại vô tận
+            effect: "fade", // Hiệu ứng chuyển cảnh mờ dần
+            autoplay: {
+                delay: 5000, // Tự động chuyển sau 5 giây
+                disableOnInteraction: false,
+            },
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            },
+        });
+
+        // Hiệu ứng đổi màu menu khi cuộn trang
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('bg-white/100', 'py-2', 'shadow-md');
+                nav.classList.remove('bg-white/90', 'py-4');
+            } else {
+                nav.classList.add('bg-white/90', 'py-4');
+                nav.classList.remove('bg-white/100', 'py-2', 'shadow-md');
+            }
+        });
+    </script>
+</body>
+</html>
